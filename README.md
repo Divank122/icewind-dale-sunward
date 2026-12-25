@@ -1,6 +1,6 @@
 # 冰风谷 逐日之旅
 
-[进入冰风谷](https://divank122.github.io/icewind-dale-sunward/)　**0.2.1**　Divank
+[进入冰风谷](https://divank122.github.io/icewind-dale-sunward/)　**0.2.2**　Divank
 
 从十径出发，飞越十镇和三湖，沿浮冰之海前往冬至岛。在「全境地图」上选择地标，点击「飞往」沿途看风景，或用「直达」切换到目的地。按 **V** 可以从第一人称切换到雪枭视角。
 
